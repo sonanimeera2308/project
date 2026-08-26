@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Supporters | Paws of Hope</title>
+    <meta name="description" content="Meet the generous supporters powering Paws of Hope's rescue work in Bhavnagar, Gujarat.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- Page transition curtain: covers on load, retracts via script.js; also used for smooth internal navigation. -->
+<div class="page-transition-overlay active" aria-hidden="true">
+    <div class="page-transition-mark"><i class="fa-solid fa-paw"></i></div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <a class="logo" href="index.html">
+        <i class="fas fa-paw"></i>
+        <span>Paws of Hope</span>
+    </a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="mission.html">Mission</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ================= HERO ================= -->
+<section class="page-banner">
+    <div class="banner-content">
+        <span class="eyebrow" style="justify-content:center;">Supporters</span>
+        <h1>Our Supporters</h1>
+        <p>Every rescue starts with someone who cared enough to give.</p>
+    </div>
+</section>
+
+<!-- ======= DONOR LIST ======= -->
+
+<section class="donor-section">
+
+    <div class="container">
+
+        <h2>Our Supporters ❤️</h2>
+
+        <p class="donor-subtitle">
+            Thank you to everyone who supports Paws of Hope.
+        </p>
+
+        <!-- Total Donors -->
+        <div class="donor-stats">
+
+            <div class="donor-stat-card">
+                <i class="fas fa-users"></i>
+                <h3 id="totalDonors">0</h3>
+                <p>People Donated</p>
+            </div>
+
+            <div class="donor-stat-card">
+                <i class="fas fa-heart"></i>
+                <h3 id="totalAmount">₹0</h3>
+                <p>Total Donations</p>
+            </div>
+
+        </div>
+
+        <!-- Donor Table -->
+        <div class="donor-table-wrapper">
+
+            <table class="donor-table">
+
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Donor Name</th>
+                        <th>Amount</th>
+                        <th>Donation Type</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody id="donorList">
+                    <!-- Donors will appear here -->
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p id="noDonors" class="no-donors">
+            No donations yet. Be the first to support us! ❤️
+        </p>
+
+        <div style="text-align:center;margin-top:40px;">
+            <a href="donate.html" class="btn btn-amber"><i class="fas fa-heart"></i> Make a Donation</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>Paws of Hope</h3>
+            <p>Saving lives, one paw at a time.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="adopt.html">Adopt</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="mission.html">Mission</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p><i class="fas fa-envelope"></i> pawsofhope@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +91 99232 45678</p>
+            <p><i class="fas fa-map-marker-alt"></i> Bhavnagar, Gujarat</p>
+        </div>
+    </div>
+    <hr>
+    <p class="copyright">© 2026 Paws of Hope | All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

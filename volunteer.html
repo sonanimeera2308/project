@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer | Paws of Hope</title>
+    <meta name="description" content="Join Paws of Hope as a volunteer in Bhavnagar, Gujarat. Help with animal care, rescue missions, events and awareness.">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- Page transition curtain: covers on load, retracts via script.js; also used for smooth internal navigation. -->
+<div class="page-transition-overlay active" aria-hidden="true">
+    <div class="page-transition-mark"><i class="fa-solid fa-paw"></i></div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <a class="logo" href="index.html">
+        <i class="fas fa-paw"></i>
+        <span>Paws of Hope</span>
+    </a>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="mission.html">Mission</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="volunteer.html" class="active" aria-current="page">Volunteer</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main-content">
+
+<!-- ================= HERO ================= -->
+<section class="page-banner">
+    <div class="banner-content">
+        <span class="eyebrow" style="justify-content:center;">Volunteer</span>
+        <h1>Become a Volunteer</h1>
+        <p>Join our passionate team and help rescue, protect, and care for animals in need.</p>
+    </div>
+</section>
+
+<!-- ================= WHY VOLUNTEER ================= -->
+<section class="about-section">
+    <div class="about-image">
+        <img src="images/volunteer.jpg" alt="Volunteer caring for a rescued dog" loading="lazy" decoding="async">
+    </div>
+    <div class="about-text">
+        <span class="eyebrow">Why it matters</span>
+        <h2>Why Volunteer?</h2>
+        <p>
+            Volunteers are the heart of our organization. Your time, compassion, and dedication help us rescue injured animals, organize adoption events, educate communities, and provide daily care at our shelters.
+        </p>
+        <p>
+            Whether you can volunteer a few hours each week or support special events, every effort makes a meaningful difference.
+        </p>
+    </div>
+</section>
+
+<!-- ================= OPPORTUNITIES ================= -->
+<section class="values">
+    <span class="eyebrow">Ways to help</span>
+    <h2>Volunteer Opportunities</h2>
+    <div class="value-container">
+        <div class="value-card">
+            <i class="fas fa-dog"></i>
+            <h3>Animal Care</h3>
+            <p>Feed, groom, walk, and care for rescued animals.</p>
+        </div>
+        <div class="value-card">
+            <i class="fas fa-truck"></i>
+            <h3>Rescue Team</h3>
+            <p>Assist with rescue missions and animal transportation.</p>
+        </div>
+        <div class="value-card">
+            <i class="fas fa-calendar-check"></i>
+            <h3>Events</h3>
+            <p>Help organize adoption camps and awareness programs.</p>
+        </div>
+        <div class="value-card">
+            <i class="fas fa-bullhorn"></i>
+            <h3>Awareness</h3>
+            <p>Spread awareness through campaigns and social media.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= REGISTRATION FORM ================= -->
+<section class="join">
+    <div class="container">
+        <h2>Volunteer Registration</h2>
+        <p>Tell us a little about yourself and we'll match you with the right role.</p>
+
+        <form id="registrationForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Full Name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Email Address" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+
+            <label for="volunteerType">Volunteer Type</label>
+            <select id="volunteerType" required>
+                <option value="">Choose Volunteer Type</option>
+                <option value="Animal Care">Animal Care (Feeding, Grooming, Walking)</option>
+                <option value="Rescue Team">Rescue Team &amp; Transportation</option>
+                <option value="Events & Adoption">Events &amp; Adoption Camps</option>
+                <option value="Awareness & Social Media">Awareness &amp; Social Media</option>
+                <option value="General Support">General Shelter Support</option>
+            </select>
+
+            <button type="submit" class="btn btn-amber register-btn">
+                <i class="fas fa-hand-holding-heart"></i> Register as Volunteer
+            </button>
+        </form>
+
+        <p id="message" class="success"></p>
+
+        <!-- ADMIN PANEL -->
+        <div id="adminPanel">
+            <h2>Registered Volunteers</h2>
+
+            <div class="admin-stats" id="adminStats"></div>
+
+            <div class="adopt-search" style="margin-bottom:18px;">
+                <i class="fas fa-search"></i>
+                <input type="text" id="volunteerSearch" placeholder="Search by name or email…">
+            </div>
+
+            <div id="usersList"></div>
+            <button class="clear-btn" type="button">
+                <i class="fas fa-trash"></i> Delete All Registrations
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- ================= BENEFITS ================= -->
+<section class="values">
+    <span class="eyebrow">What you'll gain</span>
+    <h2>Benefits of Volunteering</h2>
+    <div class="value-container">
+        <div class="value-card">
+            <i class="fas fa-heart"></i>
+            <h3>Make an Impact</h3>
+            <p>Help save and improve the lives of countless animals.</p>
+        </div>
+        <div class="value-card">
+            <i class="fas fa-users"></i>
+            <h3>Meet Amazing People</h3>
+            <p>Work with passionate volunteers and animal lovers.</p>
+        </div>
+        <div class="value-card">
+            <i class="fas fa-certificate"></i>
+            <h3>Certificate</h3>
+            <p>Receive a volunteer appreciation certificate.</p>
+        </div>
+        <div class="value-card">
+            <i class="fas fa-smile"></i>
+            <h3>Personal Growth</h3>
+            <p>Gain valuable experience while making a difference.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="join">
+    <h2>Every Helping Hand Saves Lives ❤️</h2>
+    <p>Become part of our family and help us build a brighter future for abandoned and injured animals.</p>
+    <a href="contact.html" class="btn btn-amber">Contact Us</a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div>
+            <h3>Paws of Hope</h3>
+            <p>Saving lives, one paw at a time.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="adopt.html">Adopt</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="mission.html">Mission</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p><i class="fas fa-envelope"></i> pawsofhope@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +91 99232 45678</p>
+            <p><i class="fas fa-map-marker-alt"></i> Bhavnagar, Gujarat</p>
+        </div>
+    </div>
+    <hr>
+    <p class="copyright">© 2026 Paws of Hope | All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

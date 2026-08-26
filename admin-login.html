@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Paws of Hope | Admin Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/storage.js"></script>
+
+</head>
+
+<body class="admin-login-page">
+
+    <!-- =====================================================
+         ADMIN LOGIN CARD
+         Ye page sirf Admin Dashboard me login karne ke liye hai.
+         ===================================================== -->
+    <main class="login-box">
+
+        <!-- Paws of Hope brand icon -->
+
+        <div class="eyebrow">Paws of Hope • Admin Portal</div>
+
+        <!-- Main login heading -->
+        <h1>Welcome Back</h1>
+
+        <p class="admin-subtitle">
+            Sign in to manage rescued pets, adoption requests,
+            donations, volunteers and messages.
+        </p>
+
+        <!-- =================================================
+             LOGIN FORM
+             Username + password yaha verify hote hain.
+             ================================================= -->
+        <form id="login" class="admin-login-form">
+
+            <div class="admin-field">
+                <label for="user">Username</label>
+
+                <div class="admin-input-wrap">
+                    <i class="fa-solid fa-user" aria-hidden="true"></i>
+                    <input
+                        id="user"
+                        name="username"
+                        type="text"
+                        placeholder="Enter username"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+            </div>
+
+            <div class="admin-field">
+                <label for="pass">Password</label>
+
+                <div class="admin-input-wrap">
+                    <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                    <input
+                        id="pass"
+                        name="password"
+                        type="password"
+                        placeholder="Enter password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+            </div>
+
+            <button class="login-btn" type="submit">
+                <i class="fa-solid fa-right-to-bracket"></i>
+                Login to Dashboard
+            </button>
+
+            <!-- Login error yaha show hoga -->
+            <p id="err" class="login-error" role="alert" aria-live="polite"></p>
+        </form>
+
+        <!-- Demo credentials -->
+        <div class="demo-login">
+            <strong>Demo Login</strong><br>
+            Username: <strong>admin</strong> &nbsp;•&nbsp;
+            Password: <strong>admin123</strong>
+        </div>
+
+        <p class="admin-login-footer">
+            Frontend demo authentication only • Not secure backend authentication
+        </p>
+
+    </main>
+
+    <!-- =====================================================
+         LOGIN SCRIPT
+         Ye username/password check karke session create karta hai.
+         ===================================================== -->
+    <script>
+        const loginForm = document.getElementById("login");
+        const usernameInput = document.getElementById("user");
+        const passwordInput = document.getElementById("pass");
+        const errorMessage = document.getElementById("err");
+
+        loginForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const username = usernameInput.value.trim();
+            const password = passwordInput.value;
+
+            // Demo credentials
+            if (username === "admin" && password === "admin123") {
+
+                // Login session save karna
+                sessionStorage.setItem("pawsAdmin", "1");
+
+                // Admin Dashboard par redirect
+                window.location.href = "admin.html";
+
+            } else {
+
+                // Galat credentials par error
+                errorMessage.textContent = "Invalid username or password.";
+
+                passwordInput.value = "";
+                passwordInput.focus();
+            }
+        });
+    </script>
+
+</body>
+</html>

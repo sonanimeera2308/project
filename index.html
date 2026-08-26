@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ================= BASIC PAGE SETTINGS ================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in browser tab and search results -->
+    <title>Paws of Hope | Animal Rescue & Adoption Charity, Bhavnagar</title>
+
+    <!-- SEO description for search engines -->
+    <meta name="description" content="Paws of Hope rescues, treats and rehomes abandoned and injured animals in Bhavnagar, Gujarat. Donate, volunteer or adopt today.">
+
+    <!-- ================= EXTERNAL FONTS ================= -->
+
+    <!-- Google Font connection for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Website typography fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ================= ICON LIBRARY ================= -->
+
+    <!-- Font Awesome provides icons used throughout the website -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- ================= MAIN CSS ================= -->
+
+    <!-- Main stylesheet containing layout, colors, responsive design and animations -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= ACCESSIBILITY ================= -->
+
+<!-- Allows keyboard users to skip directly to the main page content -->
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- ================= PAGE TRANSITION ================= -->
+
+<!--
+    Page transition overlay.
+    This covers the screen during page loading/navigation.
+    The paw icon is displayed while the transition is active.
+    JavaScript controls the opening/closing animation.
+-->
+<div class="page-transition-overlay active" aria-hidden="true">
+    <div class="page-transition-mark">
+        <i class="fa-solid fa-paw"></i>
+    </div>
+</div>
+
+
+<!-- =========================================================
+     NAVIGATION BAR
+     Contains website logo and links to all main pages.
+     ========================================================= -->
+
+<header class="navbar">
+
+    <!-- Website logo and link back to homepage -->
+    <a class="logo" href="index.html">
+        <i class="fa-solid fa-paw"></i>
+        <span>Paws of Hope</span>
+    </a>
+
+    <!-- Main navigation menu -->
+    <nav>
+        <ul>
+
+            <!-- Homepage navigation link -->
+            <li>
+                <a href="index.html" class="active" aria-current="page">
+                    Home
+                </a>
+            </li>
+
+            <!-- About page navigation link -->
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <!-- Mission page navigation link -->
+            <li>
+                <a href="mission.html">Mission</a>
+            </li>
+
+            <!-- Adoption page navigation link -->
+            <li>
+                <a href="adopt.html">Adopt</a>
+            </li>
+
+            <!-- Donation page navigation link -->
+            <li>
+                <a href="donate.html">Donate</a>
+            </li>
+
+            <!-- Volunteer page navigation link -->
+            <li>
+                <a href="volunteer.html">Volunteer</a>
+            </li>
+
+            <!-- FAQ page navigation link -->
+            <li>
+                <a href="faq.html">FAQ</a>
+            </li>
+
+            <!-- Contact page navigation link -->
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <!-- Admin login page navigation link -->
+            <li>
+                <a href="admin-login.html">Admin</a>
+            </li>
+
+        </ul>
+    </nav>
+
+</header>
+
+
+<!-- ================= MAIN PAGE CONTENT ================= -->
+
+<main id="main-content">
+
+
+<!-- =========================================================
+     HERO SECTION
+     Main homepage introduction with headline and CTA buttons.
+     ========================================================= -->
+
+<section class="hero">
+
+    <!-- Decorative background blob -->
+    <div class="hero-blob hero-blob--amber" aria-hidden="true"></div>
+
+    <!-- Decorative forest-colored background blob -->
+    <div class="hero-blob hero-blob--forest" aria-hidden="true"></div>
+
+    <!-- Main hero text/content -->
+    <div class="hero-content">
+
+        <!-- Small location and establishment information -->
+        <span class="eyebrow">
+            Bhavnagar, Gujarat · Est. 2016
+        </span>
+
+        <!-- Main homepage heading -->
+        <h1>
+            Saving lives,<br>
+            <em>one paw</em> at a time
+        </h1>
+
+        <!-- Short introduction about the organization -->
+        <p>
+            Together we rescue, treat and rehome abandoned and injured
+            animals — and find every one of them a family who will love
+            them for good.
+        </p>
+
+        <!-- Hero action buttons -->
+        <div class="btn-row">
+
+            <!-- Donation call-to-action -->
+            <a href="donate.html" class="btn btn-amber">
+                <i class="fas fa-heart"></i>
+                Donate Now
+            </a>
+
+            <!-- Volunteer call-to-action -->
+            <a href="volunteer.html" class="btn btn-secondary">
+                Become a Volunteer
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT PREVIEW SECTION
+     Short introduction about Paws of Hope.
+     ========================================================= -->
+
+<section class="about-section" id="about-preview">
+
+    <!-- About section image -->
+    <div class="about-image">
+        <img
+            src="images/about.jpg"
+            alt="Volunteer holding a rescued dog"
+            loading="lazy"
+            decoding="async"
+        >
+    </div>
+
+    <!-- About section text -->
+    <div class="about-text">
+
+        <!-- Section label -->
+        <span class="eyebrow">Who we are</span>
+
+        <!-- About heading -->
+        <h2>
+            A second chance for every animal we meet
+        </h2>
+
+        <!-- Organization introduction -->
+        <p>
+            <strong>Paws of Hope</strong> is a non-profit animal charity
+            dedicated to rescuing abandoned, injured and homeless animals.
+            Our mission is to provide medical care, food, shelter and
+            loving homes for every animal in need.
+        </p>
+
+        <!-- Additional organization information -->
+        <p>
+            With the help of volunteers and generous donors, we've
+            transformed thousands of lives and continue working toward
+            a kinder future for every animal.
+        </p>
+
+        <!-- Link to complete About page -->
+        <a href="about.html" class="btn">
+            Learn More
+            <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     IMPACT / STATISTICS SECTION
+     Displays important organization statistics.
+     ========================================================= -->
+
+<section class="impact">
+
+    <!-- Impact section heading -->
+    <h2>Our Impact</h2>
+
+    <!-- Statistics container -->
+    <div class="impact-box">
+
+        <!-- Animals rescued statistic -->
+        <div class="counter">
+            <h3>2500+</h3>
+            <p>Animals Rescued</p>
+        </div>
+
+        <!-- Successful adoptions statistic -->
+        <div class="counter">
+            <h3>1800+</h3>
+            <p>Successful Adoptions</p>
+        </div>
+
+        <!-- Volunteer count statistic -->
+        <div class="counter">
+            <h3>150+</h3>
+            <p>Dedicated Volunteers</p>
+        </div>
+
+        <!-- Organization service duration -->
+        <div class="counter">
+            <h3>10+</h3>
+            <p>Years of Service</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     WHY CHOOSE US SECTION
+     Shows the main values and strengths of the organization.
+     ========================================================= -->
+
+<section class="values">
+
+    <!-- Small section label -->
+    <span class="eyebrow">Why choose us</span>
+
+    <!-- Section heading -->
+    <h2>Why Choose Paws of Hope?</h2>
+
+    <!-- Value cards container -->
+    <div class="value-container">
+
+        <!-- Compassion value card -->
+        <div class="value-card">
+            <i class="fas fa-heart"></i>
+            <h3>Compassion</h3>
+            <p>
+                Every rescued animal receives love, respect, and proper care.
+            </p>
+        </div>
+
+        <!-- Protection value card -->
+        <div class="value-card">
+            <i class="fas fa-shield-dog"></i>
+            <h3>Protection</h3>
+            <p>
+                We rescue abandoned and abused animals and provide safe shelter.
+            </p>
+        </div>
+
+        <!-- Forever homes value card -->
+        <div class="value-card">
+            <i class="fas fa-home"></i>
+            <h3>Forever Homes</h3>
+            <p>
+                Helping rescued pets find loving and responsible families.
+            </p>
+        </div>
+
+        <!-- Community value card -->
+        <div class="value-card">
+            <i class="fas fa-users"></i>
+            <h3>Community</h3>
+            <p>
+                Building awareness through education and volunteer programs.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FEATURED / ADOPTABLE ANIMALS SECTION
+     Displays selected animals available for adoption.
+     ========================================================= -->
+
+<section class="featured">
+
+    <!-- Section label -->
+    <span class="eyebrow">Ready for adoption</span>
+
+    <!-- Section heading -->
+    <h2>Meet Our Rescued Friends</h2>
+
+    <!-- Animal cards container -->
+    <div class="cards">
+
+        <!-- ================= BELLA CARD ================= -->
+
+        <div class="card">
+
+            <!-- Bella's image -->
+            <img
+                src="images/dog1.jpg"
+                alt="Bella the Dog"
+                loading="lazy"
+                decoding="async"
+            >
+
+            <!-- Animal name -->
+            <h3>Bella</h3>
+
+            <!-- Animal description -->
+            <p>
+                Bella was rescued from the streets and is now healthy,
+                playful, and looking for a forever home.
+            </p>
+
+            <!-- Link directly to Bella's adoption section -->
+            <a href="adopt.html#milo" class="btn">
+                Adopt Me
+            </a>
+
+        </div>
+
+
+        <!-- ================= LUNA CARD ================= -->
+
+        <div class="card">
+
+            <!-- Luna's image -->
+            <img
+                src="images/cat1.jpg"
+                alt="Luna the Cat"
+                loading="lazy"
+                decoding="async"
+            >
+
+            <!-- Animal name -->
+            <h3>Luna</h3>
+
+            <!-- Animal description -->
+            <p>
+                Luna was abandoned as a kitten. She loves cuddles
+                and is waiting for a caring family.
+            </p>
+
+            <!-- Link directly to Luna's adoption section -->
+            <a href="adopt.html#hope" class="btn">
+                Adopt Me
+            </a>
+
+        </div>
+
+
+        <!-- ================= ROCKY CARD ================= -->
+
+        <div class="card">
+
+            <!-- Rocky's image -->
+            <img
+                src="images/dog.jpg"
+                alt="Rocky the Dog"
+                loading="lazy"
+                decoding="async"
+            >
+
+            <!-- Animal name -->
+            <h3>Rocky</h3>
+
+            <!-- Animal description -->
+            <p>
+                Rocky recovered after emergency treatment and is now
+                energetic, friendly, and ready for adoption.
+            </p>
+
+            <!-- Link directly to Rocky's adoption section -->
+            <a href="adopt.html#rocky" class="btn">
+                Adopt Me
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Link to complete adoption page -->
+    <a
+        href="adopt.html"
+        class="btn btn-secondary"
+        style="margin-top:40px;color:var(--forest-700);border-color:var(--forest-700);"
+    >
+        View All Adoptable Pets
+        <i class="fas fa-arrow-right"></i>
+    </a>
+
+</section>
+
+
+<!-- =========================================================
+     RESCUE SUCCESS STORIES
+     Shows examples of animals successfully rescued/adopted.
+     ========================================================= -->
+
+<section class="values">
+
+    <!-- Section label -->
+    <span class="eyebrow">Real journeys</span>
+
+    <!-- Section heading -->
+    <h2>Success Stories</h2>
+
+    <!-- Success story cards -->
+    <div class="value-container">
+
+        <!-- Charlie success story -->
+        <div class="value-card">
+            <i class="fas fa-dog"></i>
+            <h3>Charlie</h3>
+            <p>
+                Charlie was rescued after a road accident. After months
+                of treatment, he found a loving family and now enjoys a happy life.
+            </p>
+        </div>
+
+        <!-- Milo success story -->
+        <div class="value-card">
+            <i class="fas fa-cat"></i>
+            <h3>Milo</h3>
+            <p>
+                Milo was abandoned as a kitten. Thanks to our volunteers,
+                he was rescued and adopted within weeks.
+            </p>
+        </div>
+
+        <!-- Hope success story -->
+        <div class="value-card">
+            <i class="fas fa-heart"></i>
+            <h3>Hope</h3>
+            <p>
+                Hope survived severe illness with medical treatment funded
+                by generous donors like you.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SERVICES SECTION
+     Shows the main services provided by Paws of Hope.
+     ========================================================= -->
+
+<section class="featured">
+
+    <!-- Section label -->
+    <span class="eyebrow">What we do</span>
+
+    <!-- Section heading -->
+    <h2>Our Services</h2>
+
+    <!-- Services cards -->
+    <div class="cards">
+
+        <!-- Animal rescue service -->
+        <div class="card">
+            <i class="fas fa-truck-medical fa-3x"></i>
+            <h3>Animal Rescue</h3>
+            <p>
+                Emergency rescue of injured, abandoned and homeless animals.
+            </p>
+        </div>
+
+        <!-- Medical care service -->
+        <div class="card">
+            <i class="fas fa-stethoscope fa-3x"></i>
+            <h3>Medical Care</h3>
+            <p>
+                Vaccination, surgeries, treatment and rehabilitation.
+            </p>
+        </div>
+
+        <!-- Adoption service -->
+        <div class="card">
+            <i class="fas fa-house fa-3x"></i>
+            <h3>Adoption</h3>
+            <p>
+                Helping rescued animals find forever loving homes.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     GALLERY PREVIEW SECTION
+     Displays selected gallery images on the homepage.
+     ========================================================= -->
+
+<section class="gallery">
+
+    <!-- Gallery section label -->
+    <span class="eyebrow">Snapshots</span>
+
+    <!-- Gallery heading -->
+    <h2>Gallery</h2>
+
+    <!-- Gallery image grid -->
+    <div class="gallery-grid">
+
+        <!-- Gallery image 1 -->
+        <img src="images/gallery1.jpg" alt="Animal 1" loading="lazy" decoding="async">
+
+        <!-- Gallery image 2 -->
+        <img src="images/gallery2.jpg" alt="Animal 2" loading="lazy" decoding="async">
+
+        <!-- Gallery image 3 -->
+        <img src="images/gallery3.jpg" alt="Animal 3" loading="lazy" decoding="async">
+
+        <!-- Gallery image 4 -->
+        <img src="images/gallery4.jpg" alt="Animal 4" loading="lazy" decoding="async">
+
+        <!-- Gallery image 5 -->
+        <img src="images/gallery5.jpg" alt="Animal 5" loading="lazy" decoding="async">
+
+        <!-- Gallery image 6 -->
+        <img src="images/gallery6.jpg" alt="Animal 6" loading="lazy" decoding="async">
+
+        <!-- Gallery image 7 -->
+        <img src="images/gallery7.jpg" alt="Animal 7" loading="lazy" decoding="async">
+
+        <!-- Gallery image 8 -->
+        <img src="images/gallery8.jpg" alt="Animal 8" loading="lazy" decoding="async">
+
+    </div>
+
+    <!-- Link to complete gallery page -->
+    <a href="gallery.html" class="btn" style="margin-top:40px;">
+        View Full Gallery
+        <i class="fas fa-arrow-right"></i>
+    </a>
+
+</section>
+
+
+<!-- =========================================================
+     DONATION CALL-TO-ACTION SECTION
+     Encourages visitors to support the organization.
+     ========================================================= -->
+
+<section class="join">
+
+    <!-- Donation CTA heading -->
+    <h2>Every Donation Saves Lives ❤️</h2>
+
+    <!-- Donation information -->
+    <p>
+        Your support provides food, medicine, shelter and hope
+        for animals waiting for a second chance.
+    </p>
+
+    <!-- Donation button -->
+    <a href="donate.html" class="btn btn-amber">
+        Donate Today
+    </a>
+
+    <!-- Volunteer button -->
+    <a href="volunteer.html" class="btn btn-secondary">
+        Become a Volunteer
+    </a>
+
+</section>
+
+
+<!-- =========================================================
+     TESTIMONIAL SECTION
+     Displays reviews/testimonials inside a carousel slider.
+     JavaScript controls slide movement and navigation dots.
+     ========================================================= -->
+
+<section class="values">
+
+    <!-- Testimonial section label -->
+    <span class="eyebrow">In their words</span>
+
+    <!-- Testimonial heading -->
+    <h2>What People Say</h2>
+
+    <!-- Main testimonial carousel -->
+    <div class="testimonial-carousel">
+
+        <!-- Carousel track used for horizontal slide movement -->
+        <div class="testimonial-track">
+
+            <!-- Container holding all testimonial slides -->
+            <div class="testimonial-slides">
+
+
+                <!-- ================= TESTIMONIAL 1 ================= -->
+
+                <div class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <!-- Person profile image -->
+                        <img
+                            src="images/person1.jpg"
+                            alt="Priya Shah"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <!-- Testimonial message -->
+                        <p>
+                            "Adopting Bella from Paws of Hope was one of the
+                            best decisions our family has ever made."
+                        </p>
+
+                        <!-- Person name -->
+                        <h3>Priya Shah</h3>
+
+                        <!-- Person role -->
+                        <span>Adopter</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= TESTIMONIAL 2 ================= -->
+
+                <div class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <!-- Person profile image -->
+                        <img
+                            src="images/person2.jpg"
+                            alt="Rahul Patel"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <!-- Testimonial message -->
+                        <p>
+                            "Volunteering here has been an incredible experience.
+                            Every rescued animal inspires us."
+                        </p>
+
+                        <!-- Person name -->
+                        <h3>Rahul Patel</h3>
+
+                        <!-- Person role -->
+                        <span>Volunteer</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= TESTIMONIAL 3 ================= -->
+
+                <div class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <!-- Person profile image -->
+                        <img
+                            src="images/person3.jpg"
+                            alt="Anjali Mehta"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <!-- Testimonial message -->
+                        <p>
+                            "I'm proud to support an organization that genuinely
+                            cares for animals and finds them loving homes."
+                        </p>
+
+                        <!-- Person name -->
+                        <h3>Anjali Mehta</h3>
+
+                        <!-- Person role -->
+                        <span>Monthly Donor</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= TESTIMONIAL CONTROLS ================= -->
+
+        <div class="testimonial-nav">
+
+            <!-- Previous testimonial button -->
+            <button
+                type="button"
+                class="testimonial-arrow testimonial-prev"
+                aria-label="Previous testimonial"
+            >
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <!-- Navigation dots are generated/controlled by JavaScript -->
+            <div class="testimonial-dots"></div>
+
+            <!-- Next testimonial button -->
+            <button
+                type="button"
+                class="testimonial-arrow testimonial-next"
+                aria-label="Next testimonial"
+            >
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= END OF MAIN CONTENT ================= -->
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+     Contains organization information, quick links,
+     social media links and contact information.
+     ========================================================= -->
+
+<footer>
+
+    <!-- Footer main content columns -->
+    <div class="footer-content">
+
+
+        <!-- ================= FOOTER BRAND ================= -->
+
+        <div>
+
+            <!-- Organization name -->
+            <h3>Paws of Hope</h3>
+
+            <!-- Organization tagline -->
+            <p>Saving lives, one paw at a time.</p>
+
+            <!-- Social media links -->
+            <div style="margin-top:18px;display:flex;gap:10px;">
+
+                <!-- Facebook -->
+                <a href="#" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <!-- Instagram -->
+                <a href="#" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <!-- Twitter -->
+                <a href="#" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+
+                <!-- YouTube -->
+                <a href="#" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= QUICK LINKS ================= -->
+
+        <div>
+
+            <!-- Quick links heading -->
+            <h3>Quick Links</h3>
+
+            <!-- Links to important website pages -->
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="adopt.html">Adopt</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="mission.html">Mission</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- ================= CONTACT INFORMATION ================= -->
+
+        <div>
+
+            <!-- Contact heading -->
+            <h3>Contact</h3>
+
+            <!-- Organization location -->
+            <p>
+                <i class="fas fa-map-marker-alt"></i>
+                Bhavnagar, Gujarat, India
+            </p>
+
+            <!-- Organization phone number -->
+            <p>
+                <i class="fas fa-phone"></i>
+                +91 99232 45678
+            </p>
+
+            <!-- Organization email -->
+            <p>
+                <i class="fas fa-envelope"></i>
+                pawsofhope@gmail.com
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer separator line -->
+    <hr>
+
+    <!-- Copyright information -->
+    <p class="copyright">
+        © 2026 Paws of Hope. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- =========================================================
+     JAVASCRIPT FILES
+     These scripts provide page interactions and functionality.
+     ========================================================= -->
+
+<!-- Main website JavaScript:
+     Handles common interactions, page transitions,
+     navigation and other website functionality. -->
+<script src="js/script.js"></script>
+
+<!-- Storage JavaScript:
+     Handles browser/local storage related data. -->
+<script src="js/storage.js"></script>
+
+<!-- Application JavaScript:
+     Handles application-specific functionality. -->
+<script src="js/app.js"></script>
+
+
+</body>
+</html>

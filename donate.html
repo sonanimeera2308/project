@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate | Paws of Hope</title>
+    <meta name="description" content="Your donation funds rescue missions, veterinary treatment, food and shelter for animals in need. Give today.">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- Page transition curtain: covers on load, retracts via script.js; also used for smooth internal navigation. -->
+<div class="page-transition-overlay active" aria-hidden="true">
+    <div class="page-transition-mark"><i class="fa-solid fa-paw"></i></div>
+</div>
+
+<!-- ======= NAVBAR ======= -->
+
+<header class="navbar">
+
+    <a class="logo" href="index.html">
+        <i class="fas fa-paw"></i>
+        <span>Paws of Hope</span>
+    </a>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="mission.html">Mission</a></li>
+            <li><a href="adopt.html">Adopt</a></li>
+            <li><a href="donate.html" class="active" aria-current="page">Donate</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main id="main-content">
+
+<!-- ======= HERO ======= -->
+
+<section class="page-banner">
+    <div class="banner-content">
+        <span class="eyebrow" style="justify-content:center;">Donate</span>
+        <h1>Support Our Mission</h1>
+        <p>Your generosity helps rescue, feed, treat, and shelter animals in need.</p>
+    </div>
+</section>
+
+<!-- ======= DONATION INFO ======= -->
+
+<section class="about-section">
+
+    <div class="about-image">
+        <img src="images/donate.jpg" alt="Donate for Animals" loading="lazy" decoding="async">
+    </div>
+
+    <div class="about-text">
+
+        <span class="eyebrow">Why donate</span>
+        <h2>Why Donate?</h2>
+
+        <p>
+            Every contribution, big or small, makes a difference.
+            Your donation provides food, medical care, rescue
+            operations, shelter, and adoption support.
+        </p>
+
+        <ul style="line-height:2.2;">
+            <li>🐶 Rescue abandoned animals</li>
+            <li>🐱 Veterinary treatment</li>
+            <li>🍖 Nutritious food</li>
+            <li>🏠 Safe shelters</li>
+            <li>❤️ Adoption programs</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- ======= DONATION IMPACT ======= -->
+
+<section class="values">
+
+    <span class="eyebrow">Where it goes</span>
+    <h2>Your Donation Can Help</h2>
+
+    <div class="value-container">
+
+        <div class="value-card">
+            <i class="fas fa-bone"></i>
+            <h3>₹500</h3>
+            <p>Provides food for one rescued animal for a week.</p>
+        </div>
+
+        <div class="value-card">
+            <i class="fas fa-syringe"></i>
+            <h3>₹1000</h3>
+            <p>Covers emergency medical treatment.</p>
+        </div>
+
+        <div class="value-card">
+            <i class="fas fa-house"></i>
+            <h3>₹2500</h3>
+            <p>Supports shelter care for rescued animals.</p>
+        </div>
+
+        <div class="value-card">
+            <i class="fas fa-heart"></i>
+            <h3>₹5000+</h3>
+            <p>Helps rescue and rehabilitate multiple animals.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======= DONATION FORM ======= -->
+
+<section class="join">
+    <div class="container">
+        <h2>Make a Donation</h2>
+        <p>Fill in your details below — every rupee goes straight to the animals who need it.</p>
+
+        <form id="registration" class="donation-form">
+
+                <label for="donorName">Full Name</label>
+                <input type="text" id="donorName" placeholder="Full Name" autocomplete="name" required>
+
+                <label for="donorEmail">Email Address</label>
+                <input type="email" id="donorEmail" placeholder="Email Address" autocomplete="email" required>
+
+                <label for="donorPhone">Mobile Number</label>
+                <input type="tel" id="donorPhone" placeholder="10-digit mobile number" inputmode="numeric" pattern="[0-9+() -]{10,16}" autocomplete="tel" required>
+
+                <label for="donorAmount">Donation Amount (₹)</label>
+                <input type="number" id="donorAmount" min="1" placeholder="Donation Amount (₹)" required>
+
+                <label for="donationType">Donation Type</label>
+                <select id="donationType" required>
+                    <option value="">Choose Donation Type</option>
+                    <option>One-Time Donation</option>
+                    <option>Monthly Donation</option>
+                    <option>Emergency Rescue Fund</option>
+                    <option>Medical Support</option>
+                </select>
+
+                <label for="paymentMethod">Payment Method</label>
+                <select id="paymentMethod" required>
+                    <option value="">Choose Payment Method</option>
+                    <option value="Online">Online</option>
+                    <option value="Cash">Cash</option>
+                </select>
+
+                <div id="onlinePaymentInfo" class="online-payment-info" hidden></div>
+
+                <label for="paymentReference">Payment / Transaction Reference</label>
+                <input type="text" id="paymentReference" placeholder="UPI / bank transaction ID (required for online, optional for cash)">
+
+                <label for="donorMessage">Message (Optional)</label>
+                <textarea id="donorMessage" rows="5" placeholder="Leave a message (Optional)"></textarea>
+
+                <button class="btn btn-amber" type="submit">
+                    <i class="fas fa-heart"></i> Donate Now
+                </button>
+
+                <div id="receiptActions" class="receipt-actions" hidden></div>
+
+            </form>
+    </div>
+</section>
+
+<!-- ======= FAQ ======= -->
+
+<section class="values">
+
+    <span class="eyebrow">Questions</span>
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="value-container">
+
+        <div class="value-card">
+            <h3>Where does my donation go?</h3>
+            <p>Your support funds animal rescue, medical treatment, shelter, food, and adoption programs.</p>
+        </div>
+
+        <div class="value-card">
+            <h3>Is my donation secure?</h3>
+            <p>Yes. In a real website, all payments would be processed through secure payment gateways.</p>
+        </div>
+
+        <div class="value-card">
+            <h3>Can I donate monthly?</h3>
+            <p>Absolutely! Monthly donations help us plan long-term rescue operations.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ======= FOOTER ======= -->
+
+</main>
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>Paws of Hope</h3>
+            <p>Saving lives, one paw at a time.</p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="adopt.html">Adopt</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="mission.html">Mission</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+            <p><i class="fas fa-envelope"></i> pawsofhope@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +91 99232 45678</p>
+            <p><i class="fas fa-map-marker-alt"></i> Bhavnagar, Gujarat</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">© 2026 Paws of Hope | All Rights Reserved.</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
